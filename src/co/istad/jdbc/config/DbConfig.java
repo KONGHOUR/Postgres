@@ -27,7 +27,7 @@ public class DbConfig {
             // Step 2. Define connection URL
             final String URL = "jdbc:postgresql://localhost:5432/postgres";
             final String USER = "postgres";
-            final String PASSWORD = "asdf";
+            final String PASSWORD = "8133";
 
             // Step 3. Establish connection
             try {

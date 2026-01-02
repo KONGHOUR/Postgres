@@ -4,6 +4,7 @@ import co.istad.jdbc.model.Product;
 import org.nocrala.tools.texttablefmt.BorderStyle;
 import org.nocrala.tools.texttablefmt.Table;
 
+
 import java.util.List;
 
 public class View {
